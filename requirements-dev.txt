@@ -1,0 +1,4 @@
+# Необязательно: run_tests.py работает без сторонних пакетов.
+pytest>=7
+pytest-cov>=4
+coverage>=7
